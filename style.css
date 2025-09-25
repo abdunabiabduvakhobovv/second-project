@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.q1 {
+    background-color: sandybrown;
+    color: black;
+    text-align: center;
+    width: 500px;
+    margin: 0 auto;
+    font-size: 20px;
+
+
+    /* bu elementni gorizontal markazga qo'yadi */
+}
+
+
+
+
+
+label {
+    color: rgb(177, 177, 0);
+    padding: 10px 30px;
+    border-radius: 10px;
+
+}
+
+div {
+    background-color: black;
+    border: 5px solid black;
+    border-radius: 10px;
+    width: 90%;
+    margin: 15px auto 0;
+
+}
+
+
+.q2 {
+    color: white;
+    background-color: green;
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+    max-width: 200px;
+}
+
+
+
+.q3 {
+    text-align: center;
+
+}
+
+.div iframe {
+    margin-left: 450px;
+}
